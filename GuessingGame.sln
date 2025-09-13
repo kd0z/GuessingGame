@@ -1,23 +1,27 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.13.35931.197 d17.13
-MinimumVisualStudioVersion = 10.0.40219.1
-Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "GuessingGame", "GuessingGame\GuessingGame.pyproj", "{01217FB0-7FB6-4F0C-8991-1FC7FB7C2857}"
-EndProject
-Global
-	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-		Debug|Any CPU = Debug|Any CPU
-		Release|Any CPU = Release|Any CPU
-	EndGlobalSection
-	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{01217FB0-7FB6-4F0C-8991-1FC7FB7C2857}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{01217FB0-7FB6-4F0C-8991-1FC7FB7C2857}.Release|Any CPU.ActiveCfg = Release|Any CPU
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
-	EndGlobalSection
-	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {F2D44B5A-E1DC-49D8-BF2D-65FEAEB0F8AA}
-	EndGlobalSection
-EndGlobal
+import random 
+def guessing_game():
+while ttrue:
+try:
+limit=int(input("Enter the maximum number for the guessing range:"))
+if limit < 1:
+print("please enter a number greater then zero.")
+coninue
+except ValueError:
+print(f"i have chosen a random number between 1 and {limit}. can you guess it?)
+while True:
+try:
+guess = int(input("Enter your guess:"))
+except ValueError:
+print("invalid input.please enter a number.")
+continue 
+if guess < number_to_guess:
+print("Too low! Try again.")
+elif guess > numder_to_guess:
+print(f"congradulations! {guess} is the correct number")
+break
+play_again = input("would you like to play again? (y/n):").strip().lower()
+if play_again !='y':
+print("Thanks for playing! goodbye.")
+break
+if__name__=="__main__":
+guessing_game()
